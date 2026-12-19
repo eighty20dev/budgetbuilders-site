@@ -18,3 +18,6 @@ about.html    Gallery photos: find "const photos" near the bottom.
 
 Everything else (page wording, layout, colors) is easiest to change by asking
 Claude.
+
+To have Claude make a change, ask it to edit the eighty20dev/budgetbuilders-site
+repository. Changes go live automatically through Netlify within about a minute.

@@ -157,7 +157,6 @@
     <div class="wrap">
       <p class="partners-title">Organizations BudgetBuilders has worked with</p>
       <div class="partners" id="partners"></div>
-      <p class="note" id="partners-note" style="text-align:center">Placeholder spots. Add partner names and logos in partners.js.</p>
     </div>
   </section>
 
@@ -189,7 +188,6 @@
       ? `<a class="partner" href="${esc(p.url)}" target="_blank" rel="noopener">${inner}</a>`
       : `<div class="partner">${inner}</div>`;
   }).join('');
-  if (!PARTNERS.some(p => p.name === 'Partner Organization')) document.getElementById('partners-note').remove();
   if (!PARTNERS.length) box.closest('section').remove();
 }
 </script>

@@ -12,10 +12,8 @@ const FOUNDER = {
   photo: '../kavin.jpg', // uses images/kavin.jpg
 };
 
-// The entries below are PLACEHOLDERS. Replace them with your real volunteers.
+// Add one line per volunteer between the brackets. Example:
+//   { name: 'Jane Doe', role: 'Volunteer', school: 'Canton High School', photo: 'jane-doe.jpg', bio: '' },
+// While this list is empty, the Team page shows only the founder card.
 const TEAM = [
-  { name: 'Volunteer Name', role: 'Volunteer', school: 'School Name', photo: '', bio: '' },
-  { name: 'Volunteer Name', role: 'Volunteer', school: 'School Name', photo: '', bio: '' },
-  { name: 'Volunteer Name', role: 'Volunteer', school: 'School Name', photo: '', bio: '' },
-  { name: 'Volunteer Name', role: 'Volunteer', school: 'School Name', photo: '', bio: '' },
 ];

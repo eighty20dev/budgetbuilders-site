@@ -39,7 +39,6 @@
     <div class="wrap">
       <div class="lead-card reveal" id="founder"></div>
       <div class="team reveal" id="team"></div>
-      <p class="note" id="placeholder-note">Placeholder cards. Add volunteer names, roles, and headshots in team.js.</p>
     </div>
   </section>
 
@@ -81,7 +80,7 @@
       </div>
     </article>`).join('');
 
-  if (!TEAM.some(p => p.name === 'Volunteer Name')) document.getElementById('placeholder-note').remove();
+  if (!TEAM.length) document.getElementById('team').remove();
 }
 </script>
 </body>

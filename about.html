@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About · BudgetBuilders</title>
+<meta name="description" content="The founder and mission behind BudgetBuilders, a student-led nonprofit in Canton, Michigan teaching money, business, and public speaking.">
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
+  @media (max-width: 860px) { .values { grid-template-columns: 1fr; } }
+  .quote { font: clamp(1.5rem, 3vw, 2.1rem)/1.3 var(--serif); color: #fff; border-left: 4px solid var(--gold); padding-left: 24px; }
+  .gallery { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); margin-top: 40px; }
+  .gallery figure { border-radius: 16px; overflow: hidden; background: var(--blue-pale); aspect-ratio: 4/3; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; }
+</style>
+</head>
+<body>
+<header></header>
+
+<main>
+  <section class="dark">
+    <div class="wrap founder">
+      <div class="photo"><span class="initials">KD</span><img src="images/kavin.jpg" alt="Kavin Dave, founder of BudgetBuilders" onerror="this.remove()"></div>
+      <div>
+        <p class="label">Meet the founder</p>
+        <h1 style="color:#fff;font-size:clamp(2.4rem,5vw,3.6rem)">Kavin Dave</h1>
+        <p style="color:var(--gold);font-weight:600;margin-top:8px">Founder &amp; President · Canton High School</p>
+        <p class="quote" style="margin-top:28px">Every student, regardless of background, deserves to understand money before adulthood forces them to.</p>
+        <p style="margin-top:24px">A student at Canton High School, Kavin has been recognized as a top public speaker in Wayne and Oakland County and leads his school's FBLA chapter. Driven by a belief that these skills should be open to everyone, he works to bring practical, hands-on lessons to the students who need them most.</p>
+        <p style="margin-top:14px">Through BudgetBuilders, he has brought money, business, and public speaking skills directly into his community, reaching over <span data-set="studentsReached">200</span> students across Michigan through hands-on workshops and interactive sessions that make personal finance accessible and practical.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split reveal">
+      <div>
+        <p class="label">Mission</p>
+        <h2>Why BudgetBuilders exists</h2>
+      </div>
+      <div>
+        <p class="lead">Nearly 2 in 3 Americans lack basic financial literacy, and schools rarely fill the gap. BudgetBuilders was created to change that, one workshop at a time.</p>
+        <p class="lead" style="margin-top:16px">The workshops go beyond money, too. Students learn how to manage money, how businesses work, and how to present their ideas with confidence. Sessions run at local recreational facilities and online, and every one is free.</p>
+      </div>
+    </div>
+    <div class="wrap values reveal">
+      <div class="card"><div class="dot blue"></div><h3>Free for everyone</h3><p>No workshop ever costs anything, so price is never the reason a student misses out.</p></div>
+      <div class="card"><div class="dot gold"></div><h3>Hands-on</h3><p>Students work through real examples and activities instead of sitting through a lecture.</p></div>
+      <div class="card"><div class="dot red"></div><h3>Students teaching students</h3><p>Every workshop is taught by students, so the lessons stay focused on what other students actually want to know.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery" class="pale">
+    <div class="wrap reveal">
+      <p class="label">In action</p>
+      <h2>Gallery</h2>
+      <div class="gallery"></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Want to get involved?</h2>
+      <div class="btns"><a class="btn btn-gold" href="get-involved.html">Get involved</a><a class="btn btn-ghost" href="team.html">See the team</a></div>
+    </div>
+  </section>
+</main>
+
+<footer></footer>
+<script src="settings.js"></script>
+<script src="main.js"></script>
+<script>
+{
+  // GALLERY: put photos in the images/ folder and list them here.
+  // Example: ['workshop-1.jpg', 'Students at a Shark Tank Workshop'],
+  const photos = [
+  ];
+  const box = document.querySelector('.gallery');
+  if (!photos.length) document.getElementById('gallery').remove();
+  else box.innerHTML = photos.map(([f, alt]) => `<figure><img src="images/${f}" alt="${alt}" loading="lazy"></figure>`).join('');
+}
+</script>
+</body>
+</html>

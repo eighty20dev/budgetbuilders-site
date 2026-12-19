@@ -1,0 +1,20 @@
+BUDGETBUILDERS WEBSITE: WHAT TO EDIT WHERE
+==========================================
+
+Open any of these files in a plain text editor (Notepad, TextEdit, or GitHub's
+pencil icon). Only change the text inside the quotes or the numbers.
+
+settings.js   Students reached, workshops hosted, email, Instagram handle.
+              Change a number once and it updates on every page.
+
+team.js       Volunteer names, roles, schools and headshot file names.
+              Headshots go in images/team/
+
+partners.js   Partner organization names and logo file names.
+              Logos go in images/partners/
+
+about.html    Gallery photos: find "const photos" near the bottom.
+              Photos go in images/
+
+Everything else (page wording, layout, colors) is easiest to change by asking
+Claude.

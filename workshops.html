@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workshops · BudgetBuilders</title>
+<meta name="description" content="Free BudgetBuilders workshops covering budgeting, investing, business basics, and public speaking, including team-based Shark Tank Workshops.">
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .topic { display: grid; grid-template-columns: 90px 1fr 1fr; gap: 40px; padding: 44px 0; border-top: 1px solid var(--line); align-items: start; }
+  .topic:first-child { border-top: 0; }
+  .topic .num { font: 3.4rem/1 var(--serif); }
+  ul.points { list-style: none; display: grid; gap: 10px; }
+  ul.points li { padding-left: 26px; position: relative; color: var(--mid); }
+  ul.points li::before { content: ""; position: absolute; left: 0; top: .6em; width: 12px; height: 2px; background: currentColor; }
+  .dark ul.points li { color: rgba(255, 255, 255, 0.8); }
+  @media (max-width: 860px) { .topic { grid-template-columns: 1fr; gap: 14px; } }
+  .formats { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
+  @media (max-width: 700px) { .formats { grid-template-columns: 1fr; } }
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .skills span { border-radius: 100px; padding: 8px 16px; font-size: .92rem; font-weight: 600; }
+  .skills span:nth-child(1) { background: var(--gold); color: var(--dark); }
+  .skills span:nth-child(2) { background: #fff; color: var(--blue); }
+  .skills span:nth-child(3) { background: var(--red); color: #fff; }
+  .skills span:nth-child(4) { background: rgba(255,255,255,.16); color: #fff; }
+  .ws-head { background: radial-gradient(ellipse 50% 90% at 12% 0%, rgba(232,160,32,.22), transparent 70%), radial-gradient(ellipse 50% 90% at 90% 10%, rgba(192,39,45,.12), transparent 70%), var(--blue-pale); }
+  .shark { background: linear-gradient(135deg, var(--blue) 0%, var(--blue-light) 100%); color: #fff; position: relative; overflow: hidden; }
+  .shark .label { color: var(--gold); }
+  .shark .lead { color: rgba(255,255,255,.88); }
+  .shark ul.points { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 20px; padding: 28px 32px; position: relative; z-index: 1; }
+  .shark ul.points li { color: #fff; }
+  .shark ul.points li::before { background: var(--gold); }
+</style>
+</head>
+<body>
+<header></header>
+
+<main>
+  <div class="page-head ws-head">
+    <div class="wrap">
+      <p class="label">Workshops</p>
+      <h1>What the <em>workshops</em> cover</h1>
+      <p class="lead">Each BudgetBuilders workshop draws from the topics below. Every session is free and interactive, and they run both in person and online.</p>
+    </div>
+  </div>
+
+  <section class="shark" id="sharktank">
+    <div class="wrap split reveal">
+      <div>
+        <p class="label">Signature workshop</p>
+        <h2 style="color:#fff">Shark Tank Workshops</h2>
+        <p class="lead" style="margin-top:16px">Students split into teams, come up with a business idea, plan out its costs, and pitch it to the room, just like on the show, with their peers as the audience. It's the one workshop that brings money, business, and public speaking together.</p>
+        <div class="skills"><span>Business concepts</span><span>Financial planning</span><span>Public speaking</span><span>Teamwork</span></div>
+      </div>
+      <ul class="points">
+        <li>Turning an idea into a simple business plan</li>
+        <li>Figuring out customers, pricing, and profit</li>
+        <li>Building a startup budget as a team</li>
+        <li>Pitching with confidence and answering questions from the audience</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="reveal" style="margin-bottom:16px">
+        <p class="label">Topics</p>
+        <h2>Topics covered</h2>
+      </div>
+      <article class="topic reveal" id="budgeting">
+        <div class="num" style="color:var(--blue)">$</div>
+        <div><h3 style="font-size:1.9rem">Budgeting and saving</h3><p class="lead" style="margin-top:10px">Practical skills for managing money at any age or income level.</p></div>
+        <ul class="points"><li>Tracking income and spending</li><li>Building a simple budget that works</li><li>Saving with a goal in mind</li><li>Needs vs. wants</li></ul>
+      </article>
+      <article class="topic reveal" id="investing">
+        <div class="num" style="color:var(--gold)">%</div>
+        <div><h3 style="font-size:1.9rem">Investing</h3><p class="lead" style="margin-top:10px">Stocks, compound interest, and building wealth over time, simplified.</p></div>
+        <ul class="points"><li>How the stock market works</li><li>The power of compound interest</li><li>Risk, diversification, and time</li><li>Starting early, even with small amounts</li></ul>
+      </article>
+      <article class="topic reveal" id="business">
+        <div class="num" style="color:var(--red)">★</div>
+        <div><h3 style="font-size:1.9rem">Business basics</h3><p class="lead" style="margin-top:10px">How businesses work and how to think like an entrepreneur.</p></div>
+        <ul class="points"><li>Coming up with a business idea</li><li>Understanding costs, pricing, and profit</li><li>Planning a budget for a business</li></ul>
+      </article>
+      <article class="topic reveal" id="speaking">
+        <div class="num" style="color:var(--blue)">◆</div>
+        <div><h3 style="font-size:1.9rem">Public speaking</h3><p class="lead" style="margin-top:10px">Presenting ideas clearly and confidently in front of a group.</p></div>
+        <ul class="points"><li>Structuring a short pitch or presentation</li><li>Speaking with confidence</li><li>Handling questions on the spot</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="pale">
+    <div class="wrap reveal">
+      <p class="label">Formats</p>
+      <h2>In person or online</h2>
+      <div class="formats">
+        <div class="card"><div class="dot gold"></div><h3>In-person workshops</h3><p>Interactive sessions at local recreational facilities and community spaces.</p></div>
+        <div class="card"><div class="dot blue"></div><h3>Online workshops</h3><p>Live virtual sessions that bring the same hands-on lessons to students anywhere.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Host a workshop</h2>
+      <p>Run a facility, club, or school group? BudgetBuilders can bring a free session to you.</p>
+      <div class="btns"><a class="btn btn-gold" href="get-involved.html#partner">Request a workshop</a></div>
+    </div>
+  </section>
+</main>
+
+<footer></footer>
+<script src="settings.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

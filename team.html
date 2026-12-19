@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team · BudgetBuilders</title>
+<meta name="description" content="The founder and student volunteers behind BudgetBuilders workshops in Canton, Michigan.">
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .lead-card { display: grid; grid-template-columns: 220px 1fr; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; max-width: 640px; margin-bottom: 32px; }
+  .lead-card .info { padding: 24px 32px; }
+  .lead-card h2 { font-size: 2rem; }
+  .lead-card a { display: inline-block; margin-top: 12px; font-weight: 600; }
+  @media (max-width: 560px) { .lead-card { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header></header>
+
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <p class="label">Team</p>
+      <h1>The <em>team</em></h1>
+      <p class="lead">The founder and the student volunteers who help out at BudgetBuilders workshops.</p>
+    </div>
+  </div>
+
+  <section class="pale" style="padding-top:64px">
+    <div class="wrap">
+      <div class="lead-card reveal" id="founder"></div>
+      <div class="team reveal" id="team"></div>
+      <p class="note" id="placeholder-note">Placeholder cards. Add volunteer names, roles, and headshots in team.js.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Join the team</h2>
+      <p>Students who want to help teach, plan events, or spread the word are always welcome.</p>
+      <div class="btns"><a class="btn btn-gold" href="get-involved.html">Apply to volunteer</a></div>
+    </div>
+  </section>
+</main>
+
+<footer></footer>
+<script src="team.js"></script>
+<script src="settings.js"></script>
+<script src="main.js"></script>
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const initials = n => n.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  const photo = p => `<div class="photo"><span class="initials">${esc(initials(p.name))}</span>${p.photo ? `<img src="images/team/${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">` : ''}</div>`;
+
+  const f = FOUNDER;
+  document.getElementById('founder').innerHTML = `${photo(f)}
+    <div class="info">
+      <h2>${esc(f.name)}</h2>
+      <p class="role" style="color:var(--red);font-weight:600;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;margin-top:6px">${esc(f.role)}</p>
+      <p style="color:var(--mid);margin-top:4px">${esc(f.school)}</p>
+      <a href="about.html">About the founder →</a>
+    </div>`;
+
+  document.getElementById('team').innerHTML = TEAM.map(p => `
+    <article class="member">${photo(p)}
+      <div class="info">
+        <h3>${esc(p.name)}</h3>
+        <p class="role">${esc(p.role)}</p>
+        ${p.school ? `<p class="school">${esc(p.school)}</p>` : ''}
+        ${p.bio ? `<p class="bio">${esc(p.bio)}</p>` : ''}
+      </div>
+    </article>`).join('');
+
+  if (!TEAM.some(p => p.name === 'Volunteer Name')) document.getElementById('placeholder-note').remove();
+}
+</script>
+</body>
+</html>

@@ -14,7 +14,7 @@ partners.js   Partner organization names and logo file names.
               Logos go in images/partners/
 
 about.html    Gallery photos: find "const photos" near the bottom.
-              Photos go in images/
+              Photos go in images/gallery/
 
 Everything else (page wording, layout, colors) is easiest to change by asking
 Claude.

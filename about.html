@@ -19,9 +19,13 @@
   .values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
   @media (max-width: 860px) { .values { grid-template-columns: 1fr; } }
   .quote { font: clamp(1.5rem, 3vw, 2.1rem)/1.3 var(--serif); color: #fff; border-left: 4px solid var(--gold); padding-left: 24px; }
-  .gallery { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); margin-top: 40px; }
-  .gallery figure { border-radius: 16px; overflow: hidden; background: var(--blue-pale); aspect-ratio: 4/3; }
-  .gallery img { width: 100%; height: 100%; object-fit: cover; }
+  .gallery { display: grid; gap: 16px; align-items: start; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); margin-top: 40px; }
+  .gallery figure { border-radius: 16px; overflow: hidden; background: #fff; border: 1px solid var(--line); display: flex; flex-direction: column; }
+  .gallery .pic { aspect-ratio: 4/3; overflow: hidden; background: var(--blue-pale); }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+  .gallery figure:hover img { transform: scale(1.03); }
+  .gallery figcaption { padding: 12px 16px 14px; font-size: .92rem; color: var(--mid); }
+  @media (min-width: 700px) { .gallery figure:first-child { grid-column: span 2; } .gallery figure:first-child .pic { aspect-ratio: 16/9; } }
 </style>
 </head>
 <body>
@@ -81,13 +85,19 @@
 <script src="main.js"></script>
 <script>
 {
-  // GALLERY: put photos in the images/ folder and list them here.
-  // Example: ['workshop-1.jpg', 'Students at a Shark Tank Workshop'],
+  // GALLERY: put photos in images/gallery/ and list them here as
+  // ['file-name.jpg', 'Caption shown under the photo'],
+  // The first photo is shown larger.
   const photos = [
+    ['pitch-canton-library.jpg', 'Presenting an example pitch at Canton Public Library'],
+    ['group-aamoc.jpg', 'Budgeting workshop with the Ann Arbor Math Olympiad Club'],
+    ['pitch-framework-aamoc.jpg', 'Teaching how to build a successful pitch'],
+    ['your-turn-aamoc.jpg', 'Teams get ready to plan their own Shark Tank pitches'],
+    ['teams-workshop.jpg', 'Students working in teams during a workshop'],
   ];
   const box = document.querySelector('.gallery');
   if (!photos.length) document.getElementById('gallery').remove();
-  else box.innerHTML = photos.map(([f, alt]) => `<figure><img src="images/${f}" alt="${alt}" loading="lazy"></figure>`).join('');
+  else box.innerHTML = photos.map(([f, cap]) => `<figure><div class="pic"><img src="images/gallery/${f}" alt="${cap}" loading="lazy"></div><figcaption>${cap}</figcaption></figure>`).join('');
 }
 </script>
 </body>

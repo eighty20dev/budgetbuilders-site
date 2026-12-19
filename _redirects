@@ -1,0 +1,2 @@
+# Send the old Netlify address to the main domain (permanent redirect)
+https://budgetbuilders.netlify.app/*  https://budgetbuildersmi.org/:splat  301!

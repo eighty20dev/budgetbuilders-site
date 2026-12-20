@@ -45,15 +45,15 @@
   .hero { padding: 72px 0 96px; background: radial-gradient(ellipse 80% 70% at 70% 0%, rgba(43,95,168,.13), transparent 70%), var(--off-white); overflow: hidden; }
   .hero .split { grid-template-columns: 1.15fr 1fr; }
   .hero .lead { margin-top: 22px; }
-  .hero-art { position: relative; max-width: 540px; width: 100%; justify-self: center; padding: 0 0 12% 10%; }
-  .hero-art .main { border-radius: 28px; overflow: hidden; aspect-ratio: 4/3; box-shadow: 0 28px 60px rgba(26,30,46,.22); background: var(--blue-pale); }
-  .hero-art .main img { width: 100%; height: 100%; object-fit: cover; }
-  .hero-art .inset { position: absolute; left: 0; bottom: 0; width: 46%; aspect-ratio: 16/10; border-radius: 18px; overflow: hidden; border: 6px solid #fff; box-shadow: 0 18px 40px rgba(26,30,46,.22); background: var(--blue-pale); }
-  .hero-art .inset img { width: 100%; height: 100%; object-fit: cover; }
-  .hero-art .chip { position: absolute; background: #fff; border: 1px solid var(--line); border-radius: 100px; padding: 10px 18px; font-weight: 600; font-size: .92rem; box-shadow: 0 8px 24px rgba(43,95,168,.14); white-space: nowrap; }
+  .hero-art { position: relative; aspect-ratio: 1; max-width: 480px; justify-self: center; width: 100%; }
+  .hero-art .ring { position: absolute; inset: 0; border-radius: 50%; border: 1px solid var(--line); }
+  .hero-art .ring.r2 { inset: 12%; border-color: rgba(232,160,32,.35); }
+  .hero-art .core { position: absolute; inset: 24%; border-radius: 32px; background: #fff; box-shadow: 0 24px 60px rgba(43,95,168,.18); display: grid; place-items: center; padding: 14%; }
+  .hero-art .chip { position: absolute; background: #fff; border: 1px solid var(--line); border-radius: 100px; padding: 10px 18px; font-weight: 600; font-size: .92rem; box-shadow: 0 8px 24px rgba(43,95,168,.1); white-space: nowrap; }
   .hero-art .chip i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; }
-  .c1 { top: -30px; right: -10px; } .c2 { bottom: 20%; right: -14px; }
-  @media (max-width: 860px) { .hero .split { grid-template-columns: 1fr; } .hero-art { max-width: 460px; } .c1 { right: 0; } .c2 { right: 0; } }
+  .c1 { top: 8%; left: -4%; } .c2 { top: 46%; right: -6%; } .c3 { bottom: 6%; left: 6%; }
+  .hero-art .fallback { font: 2rem var(--serif); color: var(--blue); text-align: center; line-height: 1.1; }
+  @media (max-width: 860px) { .hero .split { grid-template-columns: 1fr; } .hero-art { max-width: 340px; } }
   .partners-band { padding: 56px 0 64px; background: #fff; }
   .partners-title { text-align: center; font-size: .85rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--mid); }
   .partners { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 28px; }
@@ -88,11 +88,12 @@
           <a class="btn btn-ghost" href="get-involved.html#partner">Host a Workshop</a>
         </div>
       </div>
-      <div class="hero-art">
-        <div class="main"><img src="images/hero/youthtank-presenting.jpg" alt="Kavin Dave presenting at a BudgetBuilders and YouthTank Detroit Pitch Lab Workshop" width="1200" height="899"></div>
-        <div class="inset"><img src="images/hero/library-pitch.jpg" alt="Kavin Dave presenting an example pitch at Canton Public Library" loading="lazy" width="700" height="394"></div>
-        <div class="chip c1"><i style="background:var(--red)"></i>Shark Tank Workshops</div>
-        <div class="chip c2"><i style="background:var(--blue)"></i>Budgeting</div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="core"><img src="images/logo.png" alt="" onerror="this.outerHTML='<div class=fallback>Budget<br>Builders</div>'"></div>
+        <div class="chip c1"><i style="background:var(--blue)"></i>Budgeting</div>
+        <div class="chip c2"><i style="background:var(--gold)"></i>Investing</div>
+        <div class="chip c3"><i style="background:var(--red)"></i>Shark Tank Workshops</div>
       </div>
     </div>
   </section>
@@ -102,6 +103,30 @@
       <div><b data-set="studentsReached" data-fmt="plus">200+</b><span>Students reached</span></div>
       <div><b data-set="workshopsHosted" data-fmt="plus">5+</b><span>Workshops hosted</span></div>
       <div><b>100%</b><span>Free &amp; accessible</span></div>
+    </div>
+  </section>
+
+  <section class="in-action">
+    <style>
+      .in-action .split { grid-template-columns: 1fr 1.2fr; }
+      .in-action .photos { position: relative; padding: 0 0 14% 12%; }
+      .in-action .main { border-radius: 24px; overflow: hidden; aspect-ratio: 4/3; box-shadow: 0 24px 56px rgba(26,30,46,.2); background: var(--blue-pale); }
+      .in-action .inset { position: absolute; left: 0; bottom: 0; width: 46%; aspect-ratio: 16/10; border-radius: 16px; overflow: hidden; border: 6px solid #fff; box-shadow: 0 16px 36px rgba(26,30,46,.2); background: var(--blue-pale); }
+      .in-action img { width: 100%; height: 100%; object-fit: cover; }
+      .in-action .lead { margin-top: 16px; }
+      @media (max-width: 860px) { .in-action .split { grid-template-columns: 1fr; } }
+    </style>
+    <div class="wrap split reveal">
+      <div>
+        <p class="label">In action</p>
+        <h2>From recent workshops</h2>
+        <p class="lead">A Pitch Lab Workshop with YouthTank Detroit and an example pitch at Canton Public Library.</p>
+        <div class="btns"><a class="btn btn-ghost" href="about.html#gallery">See the gallery</a></div>
+      </div>
+      <div class="photos">
+        <div class="main"><img src="images/hero/youthtank-presenting.jpg" alt="Kavin Dave presenting at a BudgetBuilders and YouthTank Detroit Pitch Lab Workshop" loading="lazy" width="1200" height="899"></div>
+        <div class="inset"><img src="images/hero/library-pitch.jpg" alt="Kavin Dave presenting an example pitch at Canton Public Library" loading="lazy" width="700" height="394"></div>
+      </div>
     </div>
   </section>
 

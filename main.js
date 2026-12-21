@@ -45,7 +45,7 @@
     <div class="cols">
       <div>
         <a class="brand" href="index.html">${logo}<span>BudgetBuilders</span></a>
-        <p>A student-led nonprofit in Canton, Michigan. Free workshops in money, business, and public speaking.</p>
+        <p>A student-led organization in Canton, Michigan. Free workshops in money, business, and public speaking.</p>
       </div>
       <div><h4>Explore</h4>${pages.map(([h, n]) => `<a href="${h}">${n}</a>`).join('')}<a href="get-involved.html">Get Involved</a></div>
       <div><h4>Contact</h4><a href="mailto:${EMAIL}">${EMAIL}</a><a href="https://instagram.com/${INSTA}" target="_blank" rel="noopener">Instagram: @${INSTA}</a><span>Canton, Michigan</span></div>

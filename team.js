@@ -16,4 +16,7 @@ const FOUNDER = {
 //   { name: 'Jane Doe', role: 'Volunteer', school: 'Canton High School', photo: 'jane-doe.jpg', bio: '' },
 // While this list is empty, the Team page shows only the founder card.
 const TEAM = [
+  { name: 'Jaylen Lazaro', role: 'Volunteer', school: 'Salem High School', photo: 'jaylen-lazaro.jpg', bio: '' },
+  { name: 'Zanira Pinkihan', role: 'Volunteer', school: 'Salem High School', photo: 'zanira-pinkihan.jpg', bio: '' },
+  { name: 'Nikhil Sagar', role: 'Volunteer', school: 'Plymouth High School', photo: 'nikhil-sagar.jpg', bio: '' },
 ];
